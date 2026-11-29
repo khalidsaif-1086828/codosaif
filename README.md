@@ -10,6 +10,15 @@ A three-finger robotic gripper for bench testing on horizontal rods. A single se
 
 *SOLIDWORKS model of the gripper and the 10, 20 and 30 mm test perches.*
 
+### Additional SOLIDWORKS views
+
+![Alternate view of the gripper assembly](media/claw-assembly-angle.png)
+
+*Alternate view of the gripper assembly and test rods.*
+
+![Close-up of the gripper fingers](media/claw-finger-closeup.png)
+
+*Close-up of the hinged finger links and curved talon tips.*
 ## From bird talons to a robotic gripper
 
 The project takes inspiration from the way curved bird talons close around a branch. Hinged, curved finger links reproduce the wrapping motion, and the cable acts as a tendon. One actuator drives several joints, an arrangement known as underactuation. The finger joints can conform to the perch as the cable pulls.
